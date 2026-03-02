@@ -87,3 +87,55 @@ Wiresharkni [www.wireshark.org](https://www.wireshark.org/download.html?aktime=1
 2. **Capture** tarmoq orqali o‘tayotgan paketlarni tutib olish jarayoni.
 ![](images/Capture-19.PNG)
 
+3. Wireshark interfeysi asosiy uch qisimdan iborat:
+    1. Paketlar ro'yxati. Paketlar haqida umumiy malumot beradi.  
+    ![](images/Untitled-1.png)  
+
+    2. Tanlangan paketning ichiki tuzulishi haqida malumot beruvchi qisim.  
+    ![](images/Untitled-2.png)  
+
+    3. Tanlangan paketning 16 lik yoki ASCII kodini ko'rsatuvchi qisim.  
+    ![](images/Untitled-3.png)  
+
+## Amaliyot  
+
+> Mening kompyuterimda VM o'rnatish uchun resurslar bo'lmaganligi sababli amaliyotni VM da bajara olmayman.
+
+### ICMP protakoli orqali ping yurborish jarayoni.
+
+1. Googlega ping yuborish.  
+![](images/Capture-19-1.PNG)  
+
+2. Wireshark filtri orqali ping yuborish va javob olish jarayonini ko'rish.  
+    > BU yirda `Echo (ping) request` so'rav, `Echo (ping) reply` javob. Source yuboruvchi, Destination qabul qiluvchi.  
+
+    ![](images/Capture-20.PNG)  
+
+3. Bu yirda paketning haqida malumot olishimiz mumkin.
+    - Time to live (TTL) - paketning umri.
+    - ICMP - protacol.
+    - Source - yuboruvchi ipsi.
+    - Destination - qabul qiluvchi ipsi.  
+
+    ![](images/Capture-21.PNG)
+
+### DNS
+
+> DNS - domin nomini ip manziliga o'giruvchi xizmat.
+
+1. Domin nomi orqai ip manzilini olish jarayoni:  
+![](images/Capture-22.1.PNG)  
+
+2. Wiresharkda paketlarning uzatilishi.
+    - Standard query - dns serverga yuborilgan so'rov.
+    - Standard query response - dns server javobi.  
+
+    ![](images/Capture-22.PNG)
+
+3. Localhost yaratib login "admin" va parol "123" kititilgandan kiyingi natija.
+![](images/Capture-23.PNG)
+
+4. Http protokolida login va parolning shifrlanmagan holda ketishi.
+![](images/Capture-24.PNG)
+
+5. Https da hech narsa chiqmadi. Hech narsani rasmini qo'yishdan mano yo'q.
